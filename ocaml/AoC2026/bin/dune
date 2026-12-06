@@ -1,4 +1,4 @@
 (executable
  (public_name AoC2026)
  (name main)
- (libraries AoC2026))
+ (libraries AoC2026Lib))
